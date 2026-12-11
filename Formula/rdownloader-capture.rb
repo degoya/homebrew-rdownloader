@@ -9,7 +9,7 @@
 class RdownloaderCapture < Formula
   desc "Desktop agent handing Click'n'Load, clipboard and NZB files to rDownloader"
   homepage "https://rdownloader.net"
-  version "1.56.0"
+  version "1.57.0"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -21,23 +21,23 @@ class RdownloaderCapture < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.56.0/rdownloader-macos-aarch64.tar.gz"
-      sha256 "da366ba48a05f162943e3256432f125b99fa370871113c9b33f55301bfccd01a"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.57.0/rdownloader-macos-aarch64.tar.gz"
+      sha256 "a6a9d2775baa60816cc71b30cd9602d41ed22b8f6c98bf1eac55847bec80d898"
     end
     on_intel do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.56.0/rdownloader-macos-x86_64.tar.gz"
-      sha256 "2514b966883f8ca04343e0e0b9dafb92a032b5a00e24273bf2beb1fc6655f06f"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.57.0/rdownloader-macos-x86_64.tar.gz"
+      sha256 "00191d36974a8bfcfc12372bf30ed61cb941ba593fe8261cf200af0221751bfb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.56.0/rdownloader-linux-aarch64.tar.gz"
-      sha256 "4204ef08b568331d7f074bcd794103bbc1095e8283b90bfe91aecb7b1cfe5aa3"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.57.0/rdownloader-linux-aarch64.tar.gz"
+      sha256 "c78684b1bff0147e02939058ab299475cddefb4ca3c2eab2e6613b56e7d4e3cf"
     end
     on_intel do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.56.0/rdownloader-linux-x86_64.tar.gz"
-      sha256 "2c303564b07d92a4f04e4465be527605be5df31b9fabdb8a804b8ce655496ecb"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.57.0/rdownloader-linux-x86_64.tar.gz"
+      sha256 "e5f0e240e1580ae9fa957cce2618070e361bef22c0a2ddcb55460f5a6bdc07a3"
     end
   end
 
