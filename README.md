@@ -17,11 +17,11 @@ the second one starts it at every login, on macOS as a LaunchAgent in the login 
 
 ```bash
 brew install degoya/rdownloader/rdownloader-capture
-rdownloader-capture configure --token-stdin   # the capture token from Settings → Desktop client
+rdownloader-capture configure --token-stdin   # the capture token from Settings → Clients & API → Desktop
 brew services start rdownloader-capture
 ```
 
-Current version: 1.64.0. The formulas are written by the release workflow of
+Current version: 1.65.0. The formulas are written by the release workflow of
 [degoya/rDownloader](https://github.com/degoya/rDownloader) with every release — issues and changes go there,
 not here. The handbook's installation page:
 <https://github.com/degoya/rDownloader/wiki/installation>.

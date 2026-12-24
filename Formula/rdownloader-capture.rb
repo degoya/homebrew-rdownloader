@@ -9,7 +9,7 @@
 class RdownloaderCapture < Formula
   desc "Desktop agent handing Click'n'Load, clipboard and NZB files to rDownloader"
   homepage "https://rdownloader.net"
-  version "1.64.0"
+  version "1.65.0"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -21,23 +21,23 @@ class RdownloaderCapture < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.64.0/rdownloader-macos-aarch64.tar.gz"
-      sha256 "81b7ed1ac1f21f12c690945fb4d5f26202ec42384b884e74ba262fd89c58350c"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.65.0/rdownloader-macos-aarch64.tar.gz"
+      sha256 "5e31db8fbbbd239a60537e60298432c1da0e4eed7b7381a2072459ce1aa9cdf5"
     end
     on_intel do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.64.0/rdownloader-macos-x86_64.tar.gz"
-      sha256 "394bce408f08f6cc617939073e626e61d9f8fa0a746a799d32efed780bd5a9d1"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.65.0/rdownloader-macos-x86_64.tar.gz"
+      sha256 "7ad496e7746f8755cc46ae0715373aa21cdc4ff4259d63e620f82602359adf9e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.64.0/rdownloader-linux-aarch64.tar.gz"
-      sha256 "9a336b9dfa5cc7870e18c1231d9c0bfc8b34f0858653501c7172d24aa34aa4f7"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.65.0/rdownloader-linux-aarch64.tar.gz"
+      sha256 "98342b8f3ce0d08b67fae94145207c98a41be7db67991f079f169850dcee7f11"
     end
     on_intel do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.64.0/rdownloader-linux-x86_64.tar.gz"
-      sha256 "467a29fe4ab525cb0415d38dcc3b74251e92064d755e41d1c9016b884f61dc20"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.65.0/rdownloader-linux-x86_64.tar.gz"
+      sha256 "c8312bd1b1b1553715b801c0117779d66f1430b0c2132af20572cd4bb61708d4"
     end
   end
 
@@ -50,7 +50,7 @@ class RdownloaderCapture < Formula
   def caveats
     <<~EOS
       Pair the agent with the service once — the capture token is issued in the web interface
-      under Settings -> Desktop client and read from standard input:
+      under Settings -> Clients & API -> Desktop and read from standard input:
         rdownloader-capture configure --token-stdin
 
       Then start it now and at every login:
