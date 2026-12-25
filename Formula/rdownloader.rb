@@ -4,7 +4,7 @@
 class Rdownloader < Formula
   desc "Local-first download manager with a web interface"
   homepage "https://rdownloader.net"
-  version "1.66.0"
+  version "1.67.0"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -14,23 +14,23 @@ class Rdownloader < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.66.0/rdownloader-macos-aarch64.tar.gz"
-      sha256 "21fdd9e63cadd576b9743f66469e239b7ed0b7967c9d10182629e1e4d4d7e4e8"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.67.0/rdownloader-macos-aarch64.tar.gz"
+      sha256 "225a3347bfd913b54abd9af2e27e2da827f2ba39cdac0d23086edb28510bb7da"
     end
     on_intel do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.66.0/rdownloader-macos-x86_64.tar.gz"
-      sha256 "58620fcff5fc5b359069e07d9b11aaedeb18014b1e426ee9adae8fcc7b7203b7"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.67.0/rdownloader-macos-x86_64.tar.gz"
+      sha256 "54cc5f5879e3abbe0d7ed307b97ba17f30c7bd6cbce181635a03a1b7183b0e2b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.66.0/rdownloader-linux-aarch64.tar.gz"
-      sha256 "75745b26b0b0973b700a6f08a0b8391bde2d771823ed78d711631aa5d75fc885"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.67.0/rdownloader-linux-aarch64.tar.gz"
+      sha256 "f74df2368ff095a4526b78116579a8205a4eef9c148615c235cf5174a63095c2"
     end
     on_intel do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.66.0/rdownloader-linux-x86_64.tar.gz"
-      sha256 "f63450e4ae59b6aeef4d4559d7f12d746d2a45da714d51e8c19f9d11c9b2b9a0"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.67.0/rdownloader-linux-x86_64.tar.gz"
+      sha256 "a63b42b3845e5442c5ebd68c8c98fe4839f72b0df7886ba3b5efc5edc8fe105f"
     end
   end
 
