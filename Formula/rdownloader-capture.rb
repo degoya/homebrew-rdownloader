@@ -9,7 +9,7 @@
 class RdownloaderCapture < Formula
   desc "Desktop agent handing Click'n'Load, clipboard and NZB files to rDownloader"
   homepage "https://rdownloader.net"
-  version "1.67.0"
+  version "1.68.0"
   license "GPL-3.0-or-later"
 
   livecheck do
@@ -21,23 +21,23 @@ class RdownloaderCapture < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.67.0/rdownloader-macos-aarch64.tar.gz"
-      sha256 "225a3347bfd913b54abd9af2e27e2da827f2ba39cdac0d23086edb28510bb7da"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.68.0/rdownloader-macos-aarch64.tar.gz"
+      sha256 "9a28de517c63dd841f54bca023774d9f41a80b33e8018d17d8a5654c028aa82b"
     end
     on_intel do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.67.0/rdownloader-macos-x86_64.tar.gz"
-      sha256 "54cc5f5879e3abbe0d7ed307b97ba17f30c7bd6cbce181635a03a1b7183b0e2b"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.68.0/rdownloader-macos-x86_64.tar.gz"
+      sha256 "3730a92f30e0e8246e45c6894135e9183ef0ad68be888b004483fc9a9b760a7c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.67.0/rdownloader-linux-aarch64.tar.gz"
-      sha256 "f74df2368ff095a4526b78116579a8205a4eef9c148615c235cf5174a63095c2"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.68.0/rdownloader-linux-aarch64.tar.gz"
+      sha256 "f571a89a324bafa075db9c23d4fda7f88582e9af7663a48137a9908d6999f3ae"
     end
     on_intel do
-      url "https://github.com/degoya/rDownloader/releases/download/v1.67.0/rdownloader-linux-x86_64.tar.gz"
-      sha256 "a63b42b3845e5442c5ebd68c8c98fe4839f72b0df7886ba3b5efc5edc8fe105f"
+      url "https://github.com/degoya/rDownloader/releases/download/v1.68.0/rdownloader-linux-x86_64.tar.gz"
+      sha256 "2e4c83e1b0327bdf3d288c632afecf60d9b6fc2ce20377bba9a62fe48cb7cfe3"
     end
   end
 
@@ -59,7 +59,7 @@ class RdownloaderCapture < Formula
       On macOS it runs as a LaunchAgent in your login session, so the tray icon appears; its
       "Quit" stays quit until the next login or `brew services restart rdownloader-capture`.
       Leave the login start to `brew services`: `rdownloader-capture autostart install` would
-      register this version's path, and a second agent finds port 9666 taken.
+      start a second agent, which finds port 9666 taken.
 
       Pairing, Click'n'Load and the tray:
         https://github.com/degoya/rDownloader/wiki/capture-agent
